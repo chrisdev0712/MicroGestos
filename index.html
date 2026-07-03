@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - MicroGestos</title>
+    <style>
+        :root {
+            --bg-color: #f8f9fa;
+            --text-color: #333333;
+            --primary-color: #d32f2f;
+            --secondary-color: #1a1a1a;
+            --card-bg: #ffffff;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #121212;
+                --text-color: #e0e0e0;
+                --primary-color: #f44336;
+                --secondary-color: #1a1a1a;
+                --card-bg: #1e1e1e;
+            }
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--primary-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.1rem;
+            color: #bbbbbb;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 10px;
+            margin-top: 2rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-info {
+            background-color: var(--bg-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .contact-info p {
+            margin: 0.5rem 0;
+        }
+
+        .contact-info strong {
+            color: var(--text-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        /* Botón para alternar tema */
+        .theme-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: 2px solid white;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .theme-toggle:hover {
+            background-color: white;
+            color: var(--secondary-color);
+        }
+
+        /* Forzar modo claro/oscuro por JS */
+        body.light-mode {
+            --bg-color: #f8f9fa;
+            --text-color: #333333;
+            --primary-color: #d32f2f;
+            --secondary-color: #1a1a1a;
+            --card-bg: #ffffff;
+        }
+
+        body.dark-mode {
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --primary-color: #f44336;
+            --secondary-color: #1a1a1a;
+            --card-bg: #1e1e1e;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <button class="theme-toggle" id="themeBtn">Cambiar Tema</button>
+        <h1>Política de Privacidad</h1>
+        <p>Aplicación: <strong>MicroGestos</strong></p>
+    </header>
+
+    <div class="container">
+        <p><strong>Última actualización:</strong> 2 de Julio, 2026</p>
+
+        <p>Esta política de privacidad describe cómo se recopila, utiliza y comparte tu información cuando utilizas la aplicación móvil <strong>MicroGestos</strong> (en adelante, "la Aplicación"). Al descargar y utilizar la Aplicación, aceptas las prácticas descritas en este documento.</p>
+
+        <h2>1. Recopilación y Uso de la Información</h2>
+        <p><strong>MicroGestos</strong> fue diseñada pensando fundamentalmente en la privacidad de sus usuarios. Actualmente, la Aplicación <strong>NO</strong> recopila, almacena ni transmite ningún tipo de información personal, datos de ubicación, ni información de contacto hacia servidores externos.</p>
+        <p>Toda la información y preferencias (como el progreso del usuario o la pantalla de bienvenida) se guardan de forma estricta y local en tu dispositivo utilizando preferencias compartidas (Local Storage / Shared Preferences).</p>
+
+        <h2>2. Permisos Requeridos</h2>
+        <p>Para su correcto funcionamiento, la Aplicación no requiere permisos especiales ni invasivos (como acceso a cámara, micrófono, contactos o ubicación). No se realiza ningún tipo de rastreo de tu actividad en el dispositivo.</p>
+
+        <h2>3. Servicios de Terceros</h2>
+        <p>Dado que la Aplicación funciona de manera offline (sin necesidad de conexión a internet obligatoria para sus funciones básicas de lectura), no compartimos tu información personal con terceros.</p>
+
+        <h2>4. Seguridad de los Datos</h2>
+        <p>Valoramos la confianza que depositas en nosotros al utilizar la Aplicación. Ya que tus datos permanecen de forma local en tu dispositivo, la seguridad de la información depende de la seguridad general de tu teléfono (uso de contraseñas, PIN o biometría para bloquear la pantalla).</p>
+
+        <h2>5. Privacidad Infantil</h2>
+        <p>Nuestra Aplicación no está dirigida específicamente a menores de 13 años. No recopilamos conscientemente información de identificación personal de niños menores de 13 años. Si descubrimos que un menor nos ha proporcionado información personal de alguna manera (por ejemplo, mediante correo electrónico), tomaremos las medidas necesarias para eliminar dicha información.</p>
+
+        <h2>6. Cambios a esta Política de Privacidad</h2>
+        <p>Podemos actualizar nuestra Política de Privacidad de vez en cuando. Por lo tanto, te recomendamos revisar esta página periódicamente para detectar cualquier cambio. Te notificaremos sobre cualquier cambio publicando la nueva Política de Privacidad en esta misma página.</p>
+
+        <h2>7. Contacto</h2>
+        <p>Si tienes alguna pregunta, duda o sugerencia sobre nuestra Política de Privacidad, no dudes en ponerte en contacto directamente con el desarrollador.</p>
+        
+        <div class="contact-info">
+            <p><strong>Desarrollador:</strong> Chris</p>
+            <p><strong>Correo electrónico:</strong> <a href="mailto:chris.dev.0712@gmail.com" style="color: var(--primary-color);">chris.dev.0712@gmail.com</a></p>
+            <p><strong>Teléfono / WhatsApp:</strong> +591 75949161</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 MicroGestos. Todos los derechos reservados.
+    </footer>
+
+    <script>
+        const themeBtn = document.getElementById('themeBtn');
+        const body = document.body;
+
+        // Verificar preferencia del sistema o guardada
+        let currentTheme = localStorage.getItem('theme');
+        if (!currentTheme) {
+            currentTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+
+        if (currentTheme === 'dark') {
+            body.classList.add('dark-mode');
+        } else {
+            body.classList.add('light-mode');
+        }
+
+        themeBtn.addEventListener('click', () => {
+            if (body.classList.contains('dark-mode')) {
+                body.classList.remove('dark-mode');
+                body.classList.add('light-mode');
+                localStorage.setItem('theme', 'light');
+            } else {
+                body.classList.remove('light-mode');
+                body.classList.add('dark-mode');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+    </script>
+</body>
+</html>
